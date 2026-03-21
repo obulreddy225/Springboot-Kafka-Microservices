@@ -181,6 +181,11 @@ linger.ms
 compression.type
 enable.idempotence
 
+21. what is partition?
+A partition in Kafka is a logical division of a topic that stores messages in 
+an ordered sequence. It allows Kafka to achieve parallel processing and 
+scalability, and each message within a partition is identified by a unique offset.
+
 ⭐ Bonus Question (Very Common)
 Why Kafka Producer is fast?
 Because:
@@ -198,3 +203,17 @@ You should confidently explain these 5 topics:
 3️⃣ Acknowledgement (acks)
 4️⃣ Serialization
 5️⃣ Idempotent producer
+
+Scenario-based questions:
+🔥 1️⃣ Scenario: Messages are getting duplicated
+Question
+You notice duplicate events in Kafka. How will you handle it?
+Answer
+Enable idempotent producer
+
+Use:
+enable.idempotence=true
+Use unique key (orderId) to avoid duplicates
+Ensure proper retries configuration
+✅ Add:
+Kafka guarantees at-least-once delivery by default, so duplicates can happen.
