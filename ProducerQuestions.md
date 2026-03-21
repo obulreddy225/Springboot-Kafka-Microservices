@@ -183,21 +183,14 @@ enable.idempotence
 
 ⭐ Bonus Question (Very Common)
 Why Kafka Producer is fast?
-
 Because:
-
 Sequential disk writes
-
 Batching
-
 Compression
-
 Zero copy transfer
-
 Asynchronous I/O
 
 🎯 For Your Interview Tomorrow
-
 You should confidently explain these 5 topics:
 
 1️⃣ Producer architecture
